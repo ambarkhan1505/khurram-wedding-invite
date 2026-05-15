@@ -1,0 +1,228 @@
+/* Color Palette & Variables */
+:root {
+    --primary-bg: #4a0e17; /* Deep Maroon / Burgundy */
+    --secondary-bg: #fdfbf7; /* Cream / Off-White */
+    --gold: #d4af37; /* Antique Gold */
+    --gold-light: #f3d57d;
+    --text-dark: #2c1e16;
+    
+    --font-heading: 'Cinzel', serif;
+    --font-script: 'Great Vibes', cursive;
+    --font-body: 'Playfair Display', serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--primary-bg);
+    background-image: radial-gradient(circle at center, #6b1522 0%, #31070e 100%);
+    font-family: var(--font-body);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    color: var(--text-dark);
+}
+
+.invitation-container {
+    background-color: var(--secondary-bg);
+    max-width: 600px;
+    width: 100%;
+    padding: 40px 30px;
+    border: 2px solid var(--gold);
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.5), inset 0 0 15px rgba(212, 175, 55, 0.2);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Inner decorative border */
+.invitation-container::before {
+    content: '';
+    position: absolute;
+    top: 10px; left: 10px; right: 10px; bottom: 10px;
+    border: 1px solid var(--gold);
+    border-radius: 10px;
+    pointer-events: none;
+    opacity: 0.5;
+}
+
+.bismillah {
+    font-size: 2.5rem;
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.sub-text {
+    font-size: 0.95rem;
+    font-style: italic;
+    color: var(--text-dark);
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.divider {
+    color: var(--gold);
+    font-size: 1.2rem;
+    margin: 20px 0;
+    letter-spacing: 5px;
+}
+
+.intro-text {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.names-section {
+    margin: 30px 0;
+}
+
+.groom-name, .bride-name {
+    font-family: var(--font-heading);
+    color: var(--primary-bg);
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin: 5px 0;
+    letter-spacing: 1px;
+}
+
+.parents-text {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.weds-text {
+    font-family: var(--font-script);
+    font-size: 2.8rem;
+    color: var(--gold);
+    margin: -10px 0;
+}
+
+.countdown-section {
+    margin: 25px 0;
+    padding: 15px;
+    background: rgba(212, 175, 55, 0.1);
+    border-radius: 8px;
+}
+
+.countdown-title {
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    color: var(--primary-bg);
+    margin-bottom: 10px;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    font-family: var(--font-heading);
+    color: var(--primary-bg);
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.events-section {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.event-card {
+    padding: 20px;
+    border-top: 1px solid rgba(212, 175, 55, 0.4);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.4);
+}
+
+.event-title {
+    font-family: var(--font-heading);
+    color: var(--primary-bg);
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.event-date {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--gold);
+    margin-bottom: 5px;
+}
+
+.event-time {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.event-venue {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #444;
+}
+
+.footer {
+    margin-top: 30px;
+    line-height: 1.6;
+}
+
+.welcome-text {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    color: var(--primary-bg);
+    margin-bottom: 15px;
+}
+
+.contact-details {
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.duas-text {
+    font-family: var(--font-script);
+    font-size: 1.8rem;
+    color: var(--gold);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 480px) {
+    .groom-name, .bride-name { font-size: 1.8rem; }
+    .weds-text { font-size: 2.4rem; }
+    .countdown { gap: 10px; font-size: 1rem; }
+    .invitation-container { padding: 30px 15px; }
+}
+/* Styling for Clickable Map Links */
+.map-link {
+    color: var(--primary-bg);
+    text-decoration: none;
+    border-bottom: 1px dashed var(--gold); /* Gives a subtle visual cue that it is clickable */
+    transition: all 0.3s ease;
+    display: inline-block;
+    margin-top: 5px;
+}
+
+.map-link:hover {
+    color: var(--gold);
+    border-bottom: 1px solid var(--gold);
+}
+/* Styling for Clickable WhatsApp Link */
+.whatsapp-link {
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.whatsapp-link:hover {
+    color: var(--primary-bg);
+    border-bottom: 1px solid var(--primary-bg);
+}
